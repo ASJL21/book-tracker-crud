@@ -71,9 +71,10 @@ body {
 }
 
 .hero-image img {
-    width: 450px;
-    height: auto;
-    animation: float 4s ease-in-out infinite;
+    
+    width:100%;
+    max-width:450px;
+    height:auto;
 }
 
 
@@ -349,4 +350,35 @@ body {
         font-size: 11px;
         padding: 5px;
     }
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 40px;
+        min-height: auto;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .Tagline {
+        width: 100%;
+        font-size: 42px;
+    }
+
+    .Tagline-s {
+        width: 100%;
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .hero-image img {
+        width: 280px;
+    }
+
 }
