@@ -5,9 +5,9 @@
 }
 
 body {
-    background-color: #fffdfd;
+    background-color: #FBF5A7;
     font-family: Arial, sans-serif;
-    color: #222;
+    color: #B331F1;
 }
 
 
@@ -17,8 +17,8 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
-    background-color: white;
-    border-bottom: 1px solid #ccc;
+    background-color: #FBF5A7;
+    border-bottom: 1px solid #FF97D0;
 }
 
 .logo {
@@ -35,12 +35,12 @@ body {
 
 .nav-link a {
     text-decoration: none;
-    color: #444;
+    color: #B331F1;
     font-size: 16px;
 }
 
 .nav-link a:hover {
-    color: black;
+    color: #FF62BB;
 }
 
 /* Hero */
@@ -48,6 +48,7 @@ body {
 .hero {
     text-align: center;
     padding: 80px 20px;
+    background-color: #FF97D0;
 }
 
 .Tagline {
@@ -57,7 +58,8 @@ body {
 
 .Tagline-s {
     font-size: 18px;
-    color: #666;
+    color: #B331F1;
+    margin-bottom: 10px;
 }
 
 /* Form Section */
@@ -82,10 +84,10 @@ body {
 .add-book-box {
     width: 500px;
     margin: auto;
-    background-color: white;
+    background-color: #FBF5A7;
     padding: 25px;
     border-radius: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid #FF97D0;
 }
 
 .form-group {
@@ -97,7 +99,7 @@ body {
 .Status {
     width: 100%;
     padding: 10px;
-    border: 1px solid #bbb;
+    border: 1px solid #FF62BB;
     border-radius: 4px;
     font-size: 14px;
 }
@@ -105,15 +107,15 @@ body {
 .add-btn {
     width: 100%;
     padding: 12px;
-    background-color: #222;
-    color: white;
+    background-color: #B331F1;
+    color: #FBF5A7;
     border: none;
     cursor: pointer;
     margin-top: 15px;
 }
 
 .add-btn:hover {
-    background-color: #444;
+    background-color: #FF62BB;
 }
 
 /* Book Cards */
@@ -128,8 +130,8 @@ body {
 
 .book-card {
     width: 300px;
-    background-color: white;
-    border: 1px solid #ddd;
+    background-color: #FBF5A7;
+    border: 1px solid #FF97D0;
     border-radius: 8px;
     padding: 15px;
 
@@ -141,13 +143,13 @@ body {
 
 .book-card input {
     padding: 8px;
-    border: 1px solid #ccc;
-    background-color: #f9f9f9;
+    border: 1px solid #FF62BB;
+    background-color: #FF97D0;
     width: 100%;
 }
 
 .book-card input[readonly] {
-    background-color: #eee;
+    background-color: #FF97D0;
 }
 
 
@@ -159,8 +161,9 @@ body {
     padding: 6px;
     font-size: 12px;
     border: none;
-    color: rgb(17, 38, 120);
+    color: #B331F1;
     cursor: pointer;
+    background-color: #0b0b0b;
 }
 
 .edit-btn:hover,
@@ -171,8 +174,8 @@ body {
 
 
 .footer {
-    background-color: #222;
-    color: white;
+    background-color: #B331F1;
+    color: #FBF5A7;
     padding: 25px 40px;
     margin-top: 50px;
 }
@@ -201,12 +204,12 @@ body {
 
 .footer-links a {
     text-decoration: none;
-    color: #ccc;
+    color: #FF97D0;
     font-size: 14px;
 }
 
 .nyt-divider-double {
     border: none;
-    border-top: 1px solid #faf9f9;
-    margin-top: 10px;
+    border-top: 1px solid #FF62BB;
+    margin-top: 1;
 }
