@@ -14,6 +14,11 @@ addbtn.addEventListener("click" , function crudprogram(){
     const pagevalue = mypage.value;
     const statusvalue = myStatus.value;
 
+    if (bookvalue === "" || authorvalue === "" || pagevalue === "") {
+        alert("Please fill in all the fields before adding a book.");
+        return;
+    }
+
     const newdiv = document.createElement("div");
     displaydiv.appendChild(newdiv);
     newdiv.classList.add("book-card");
