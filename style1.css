@@ -1,0 +1,417 @@
+/* =========================================================
+   Book Tracker — warm minimal theme, built for laptop screens
+   Tokens
+   ========================================================= */
+:root{
+  --bg:            #fbf7f1;   /* warm ivory page background */
+  --bg-soft:       #f3ece1;   /* warm card / panel background */
+  --bg-hover:      #ebe1d1;
+  --border:        #e2d6c3;   /* warm tan hairline */
+  --text:          #1f1b16;   /* near-black, warm undertone, high contrast */
+  --text-muted:    #6e6255;   /* warm muted brown-gray */
+  --accent:        #a8631b;   /* warm amber accent, used sparingly */
+  --accent-soft:   #f3e3cc;
+  --danger:        #b7472a;
+  --danger-soft:   #f7e6df;
+  --success:       #3f7d4a;
+  --success-soft:  #e8f0e6;
+  --radius-sm:     6px;
+  --radius-md:     10px;
+  --shadow-card:   0 1px 2px rgba(31,27,22,0.06), 0 1px 1px rgba(31,27,22,0.04);
+  --shadow-hover:  0 4px 14px rgba(31,27,22,0.10), 0 1px 3px rgba(31,27,22,0.06);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+  --page-max: 1120px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+hr{
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 48px 0;
+}
+
+.container{
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 0 40px 100px;
+}
+
+/* =========================================================
+   Header — scrolls away with the page, not sticky
+   ========================================================= */
+.header{
+  position: static;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 40px;
+  max-width: var(--page-max);
+  margin: 0 auto;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo{
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.nav-link{
+  display: flex;
+  gap: 4px;
+}
+
+.nav-link a{
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-link a:hover{
+  background: var(--bg-soft);
+  color: var(--text);
+}
+
+/* =========================================================
+   Hero — side-by-side on laptop widths
+   ========================================================= */
+.hero{
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+  padding: 72px 0 40px;
+  text-align: left;
+}
+
+.Tagline{
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0 0 16px;
+  color: var(--text);
+}
+
+.Tagline-s{
+  font-size: 16.5px;
+  color: var(--text-muted);
+  max-width: 420px;
+  margin: 0;
+}
+
+.hero-image{
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img{
+  width: 100%;
+  max-width: 420px;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+/* =========================================================
+   Add Books section
+   ========================================================= */
+.add-book-tagline{
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.add-book-box{
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+}
+
+.add-book-box form{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.form-group{
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group label{
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.form-group input,
+#Status{
+  font-family: var(--font);
+  font-size: 14.5px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-group input:focus,
+#Status:focus{
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+label[for="Status"]{
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin: 20px 0 7px;
+}
+
+#Status{
+  width: 100%;
+  max-width: 260px;
+  cursor: pointer;
+  appearance: none;
+  background-color: var(--bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%236e6255' stroke-width='1.4' fill='none' fill-rule='evenodd'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+}
+
+.add-btn{
+  margin-top: 24px;
+  font-family: var(--font);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #fbf7f1;
+  background: var(--text);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 11px 22px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.add-btn:hover{ background: #37302a; }
+.add-btn:active{ transform: scale(0.98); }
+
+/* =========================================================
+   Your Books
+   ========================================================= */
+#your-books{
+  margin-top: 48px;
+}
+
+#displaydiv{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.book-card{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.book-card:hover{
+  box-shadow: var(--shadow-hover);
+  border-color: #d4c3a8;
+}
+
+.book-card input{
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg-soft);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  flex: 1 1 160px;
+  min-width: 0;
+}
+
+.book-card input:read-only{
+  background: var(--bg-soft);
+  color: var(--text);
+}
+
+.book-card input:not(:read-only){
+  background: var(--bg);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.book-card input.book{
+  flex: 1 1 220px;
+  font-weight: 600;
+}
+
+.book-card input.status{
+  flex: 0 1 150px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+
+/* Card action buttons */
+.book-card button{
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  cursor: pointer;
+  background: var(--bg);
+  color: var(--text-muted);
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.edit-btn:hover{
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.save-btn:hover{
+  background: var(--success-soft);
+  color: var(--success);
+  border-color: var(--success);
+}
+
+.delete-btn:hover{
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.footer{
+  border-top: 1px solid var(--border);
+  margin-top: 72px;
+  padding: 40px 40px 48px;
+  background: var(--bg-soft);
+}
+
+.footer-content{
+  max-width: var(--page-max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+}
+
+.footer-logo h3{
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.footer-logo h3:nth-child(2){
+  font-weight: 400;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.footer-links h4{
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.footer-links a{
+  display: block;
+  font-size: 14px;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 9px;
+  transition: color 0.15s ease;
+}
+
+.footer-links a:hover{ color: var(--text); }
+
+.footer-links p{
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 14px;
+}
+
+/* =========================================================
+   Responsive fallbacks (tablet / mobile)
+   ========================================================= */
+@media (max-width: 960px){
+  .hero{
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .Tagline-s{ margin: 0 auto; }
+  .hero-image{ margin-top: 8px; }
+  .add-book-box form{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px){
+  .container{ padding: 0 20px 80px; }
+  .header{ padding: 18px 20px; }
+  .add-book-box form{
+    grid-template-columns: 1fr;
+  }
+  .footer-content{
+    grid-template-columns: 1fr;
+  }
+  .Tagline{ font-size: 26px; }
+}
+
+/* Accessibility: visible focus for keyboard users */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
